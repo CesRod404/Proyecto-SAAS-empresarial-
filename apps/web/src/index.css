@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --nexo-navy: #172554;
+  --nexo-navy-secondary: #1e3a5f;
+  --nexo-emerald: #10b981;
+  --nexo-bg: #f8fafc;
+  --nexo-surface: #ffffff;
+  --nexo-ink-primary: #0f172a;
+  --nexo-ink-secondary: #64748b;
+  --nexo-border: #e2e8f0;
+}
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: var(--nexo-ink-primary);
+    background-color: var(--nexo-bg);
+  }
+
+  * {
+    border-color: var(--nexo-border);
+  }
+}
